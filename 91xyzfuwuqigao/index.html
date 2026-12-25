@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91xyz服务器_高防游戏服务器租用_云服务器托管</title>
+<meta name="description" content="91xyz服务器提供高防游戏服务器租用与云服务器托管，覆盖多地骨干节点，弹性配置、秒级交付，7×24 小时技术支持，保障游戏与业务稳定运行。">
+<meta name="keywords" content="91xyz服务器,高防游戏服务器租用,云服务器托管,独立服务器,游戏服务器">
+<meta name="author" content="91xyz服务器">
+<meta name="theme-color" content="#0E1A33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="91xyz服务器_高防游戏服务器租用_云服务器托管">
+<meta property="og:description" content="高防游戏服务器租用与云服务器托管平台，多地节点就近接入，秒级交付，7×24 值守。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "91xyz服务器",
+      "alternateName": "91xyz服务器高防云主机",
+      "description": "91xyz服务器是提供高防游戏服务器租用与云服务器托管的服务商，覆盖华东、华北、华南与香港、新加坡、洛杉矶等节点。",
+      "url": "https://www.91xyz.example/",
+      "areaServed": "CN",
+      "foundingDate": "2016",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-400-840-1920",
+        "contactType": "销售与技术咨询",
+        "availableLanguage": "zh-CN",
+        "contactOption": "TollFree"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "91xyz服务器",
+      "url": "https://www.91xyz.example/",
+      "inLanguage": "zh-CN",
+      "description": "91xyz服务器官网，高防游戏服务器租用与云服务器托管。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "91xyz服务器的游戏服务器需要备案吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "选择香港、新加坡或洛杉矶节点无需备案，购买后即可上线；选择境内节点需按流程提交 ICP 备案资料，我们的顾问会全程协助核对材料。"}
+        },
+        {
+          "@type": "Question",
+          "name": "更换服务器时数据迁移麻烦吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "91xyz服务器提供免费迁移协助，工程师会评估现有环境、规划停机窗口，并通过快照与增量同步完成数据搬迁。"}
+        },
+        {
+          "@type": "Question",
+          "name": "遭遇攻击时平台如何处理？",
+          "acceptedAnswer": {"@type": "Answer", "text": "流量进入全网防护池后由边缘节点识别异常特征并自动牵引清洗，值班工程师同步介入调整策略，必要时临时提升防护带宽。"}
+        },
+        {
+          "@type": "Question",
+          "name": "支持哪些付费方式与退款政策？",
+          "acceptedAnswer": {"@type": "Answer", "text": "支持月付、季付、年付及对公转账，年付享阶梯折扣；首次购买 72 小时内如出现无法解决的网络或硬件问题，可申请整月退款。"}
+        },
+        {
+          "@type": "Question",
+          "name": "可以安装哪些操作系统与面板？",
+          "acceptedAnswer": {"@type": "Answer", "text": "控制台提供 CentOS、Ubuntu、Debian、Windows Server 等镜像，也支持自定义 ISO 与常见运维面板的一键安装。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2E7CF6;
+  --brand-deep:#1B4FB8;
+  --accent:#2ED3C6;
+  --ink:#0E1A33;
+  --text:#20304F;
+  --muted:#5C6E8C;
+  --bg:#F4F7FC;
+  --line:#DCE4F2;
+  --shadow:0 12px 32px rgba(14,26,51,.10);
+  --radius:16px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Segoe UI",system-ui,-apple-system,sans-serif;
+  font-size:clamp(15px,.6vw + 13px,17px);
+  line-height:1.75;
+  color:var(--text);
+  background:var(--bg);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{color:var(--ink);line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.02rem,1.4vw,1.18rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(14,26,51,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.09);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.12rem;color:#fff;letter-spacing:.3px}
+.logo .dot{width:.68rem;height:.68rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(46,211,198,.2)}
+.nav{margin-left:auto;display:flex;gap:1.3rem;align-items:center}
+.nav a{color:#C6D5EE;font-size:.94rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:color .25s,border-color .25s}
+.nav a:hover,.nav a:focus-visible{color:#fff;border-bottom-color:var(--accent)}
+.nav-toggle{
+  display:none;margin-left:auto;flex-direction:column;gap:5px;
+  background:transparent;border:1px solid rgba(255,255,255,.25);
+  border-radius:10px;padding:.5rem .58rem;cursor:pointer;
+}
+.nav-toggle span{width:20px;height:2px;background:#fff;display:block;border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  border-radius:999px;padding:.78rem 1.45rem;font-weight:600;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s,border-color .2s;
+}
+.btn.primary{background:linear-gradient(135deg,#2E7CF6,#63A8FF);color:#fff;box-shadow:0 10px 24px rgba(46,124,246,.34)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(46,124,246,.42)}
+.btn.ghost{background:rgba(255,255,255,.09);color:#fff;border-color:rgba(255,255,255,.36)}
+.btn.ghost:hover{background:rgba(255,255,255,.18)}
+.btn.small{padding:.55rem 1rem;font-size:.87rem}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:radial-gradient(1100px 620px at 14% -10%,#1C3F7C 0%,#0E1A33 62%);
+  color:#D8E4F8;
+  padding:clamp(2.4rem,6vw,4.8rem) 0 clamp(2.6rem,6vw,4.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(46,211,198,.4);border-radius:999px;
+  padding:.25rem .85rem;margin:0 0 1.1rem;
+}
+.hero h1{color:#fff}
+.lead{color:#BFD1EC;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;list-style:none;margin-top:2.2rem}
+.stats li{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);
+  border-radius:14px;padding:.85rem .7rem;text-align:center;
+  transition:background .25s,transform .25s;
+}
+.stats li:hover{background:rgba(255,255,255,.11);transform:translateY(-3px)}
+.stats b{display:block;font-size:1.3rem;color:#fff;line-height:1.4}
+.stats span{font-size:.78rem;color:#9FB4D4}
+.hero-figure{
+  border-radius:22px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 26px 60px rgba(4,12,28,.5);
+}
+.hero-figure img{width:100%;aspect-ratio:9/7;object-fit:cover}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5.5vw,4.4rem) 0}
+.band-light{background:#fff}
+.band-tint{background:#EDF3FB}
+.sec-head{max-width:66ch;margin-bottom:2rem}
+.sec-head h2{margin-bottom:.45rem}
+.sec-head p{color:var(--muted);margin:0}
+.kv-label{font-size:.8rem;letter-spacing:.14em;color:var(--brand);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+/* ---------- Plans ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;color:var(--muted);cursor:pointer;
+  font-family:inherit;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(46,124,246,.28)}
+.search{position:relative;margin-left:auto}
+.search input{
+  border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--text);
+  padding:.55rem 1.1rem .55rem 2.3rem;font-size:.88rem;font-family:inherit;
+  min-width:min(280px,64vw);transition:border-color .2s,box-shadow .2s;
+}
+.search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(46,124,246,.15);outline:none}
+.search svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);width:1rem;height:1rem;fill:var(--muted)}
+.result-line{font-size:.85rem;color:var(--muted);margin:.2rem 0 1.3rem}
+.plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.15rem}
+.plan{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;display:flex;flex-direction:column;gap:.65rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.plan:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#B6CBF2}
+.plan[hidden]{display:none}
+.tag{display:inline-block;align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand-deep);background:#E6EFFE;border-radius:7px;padding:.16rem .62rem}
+.plan h3{margin:0}
+.spec{list-style:none;font-size:.9rem;color:var(--muted);display:grid;gap:.28rem}
+.spec li::before{content:"▹";color:var(--accent);margin-right:.42rem;font-weight:700}
+.price{margin:.35rem 0 0;font-size:.84rem;color:var(--muted)}
+.price strong{font-size:1.5rem;color:var(--ink);margin-right:.15rem}
+.plan .btn{margin-top:auto;background:#F0F5FF;color:var(--brand-deep);border-color:#D5E3FB}
+.plan .btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{
+  background:#fff;border:1px dashed #C3D4F0;border-radius:14px;padding:1.6rem;
+  text-align:center;color:var(--muted);font-size:.92rem;
+}
+
+/* ---------- Feature cards ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.15rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#E8F0FE,#DCF6F4);color:var(--brand-deep);
+  font-size:1.15rem;font-weight:800;margin-bottom:.9rem;
+}
+.feature p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* ---------- Nodes ---------- */
+.node-media{border-radius:20px;overflow:hidden;margin-bottom:1.6rem;border:1px solid var(--line)}
+.node-media img{width:100%;aspect-ratio:21/8;object-fit:cover}
+.node-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.node{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  transition:border-color .25s,transform .25s;
+}
+.node:hover{border-color:var(--brand);transform:translateY(-4px)}
+.node h3{margin:0 0 .3rem;font-size:1.02rem}
+.node .meta{display:flex;justify-content:space-between;font-size:.84rem;color:var(--brand-deep);font-weight:600;margin-bottom:.35rem}
+.node p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* ---------- Cases ---------- */
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.15rem;margin-bottom:1.6rem}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.case blockquote{margin:0 0 1rem;color:var(--text);font-size:.95rem}
+.case .who{display:flex;align-items:center;gap:.7rem}
+.case .who img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #E6EFFE}
+.case .who b{display:block;font-size:.9rem;color:var(--ink)}
+.case .who span{font-size:.79rem;color:var(--muted)}
+.like-row{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+.like{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  padding:.6rem 1.25rem;font-size:.9rem;font-weight:600;font-family:inherit;cursor:pointer;
+  transition:all .22s;
+}
+.like:hover{border-color:var(--brand);transform:translateY(-2px)}
+.like .heart{font-size:1rem;transition:transform .25s}
+.like.on{background:#E6EFFE;border-color:var(--brand);color:var(--brand-deep)}
+.like.on .heart{transform:scale(1.18)}
+.like-row .hint{font-size:.84rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;transition:border-color .25s,box-shadow .25s;
+}
+.faq-item:hover{border-color:#B6CBF2}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1.05rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;transition:color .2s;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{
+  flex:none;width:24px;height:24px;border-radius:50%;background:#E6EFFE;color:var(--brand);
+  display:grid;place-items:center;font-size:.95rem;line-height:1;transition:all .25s;
+}
+.faq-q[aria-expanded="true"] .ico{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.93rem}
+
+/* ---------- Contact ---------- */
+.contact{
+  background:linear-gradient(135deg,#12264A 0%,#0E1A33 70%);
+  color:#CBD9EE;
+}
+.contact h2{color:#fff}
+.contact p{color:#B3C5E0}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.info-list{list-style:none;display:grid;gap:.85rem}
+.info-list li{
+  display:flex;gap:.8rem;align-items:flex-start;font-size:.92rem;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);
+  border-radius:12px;padding:.85rem 1rem;
+}
+.info-list li strong{color:#fff;display:block;font-size:.85rem;letter-spacing:.04em}
+.info-list li span{color:#AFC3E0}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0B1529;color:#9FB2D0;padding:clamp(2rem,5vw,3.2rem) 0 1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer .logo{color:#fff;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;color:#93A7C6;max-width:40ch}
+.copy{border-top:1px solid rgba(255,255,255,.09);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#7F94B4;text-align:center}
+
+/* ---------- Floating UI ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0E1A33;color:#fff;font-size:.9rem;padding:.75rem 1.4rem;border-radius:999px;
+  box-shadow:0 16px 36px rgba(5,12,26,.4);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:90;max-width:90vw;text-align:center;
+  border:1px solid rgba(46,211,198,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  display:grid;place-items:center;font-size:1.05rem;box-shadow:0 10px 24px rgba(14,26,51,.16);
+  opacity:0;pointer-events:none;transform:translateY(.8rem);transition:all .28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .nav{
+    flex-basis:100%;margin-left:0;display:none;flex-direction:column;
+    align-items:flex-start;gap:.15rem;padding:.4rem 0 .6rem;
+    border-top:1px solid rgba(255,255,255,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.62rem 0;font-size:.95rem;border-bottom:1px solid rgba(255,255,255,.07)}
+}
+@media (max-width:640px){
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .filters{gap:.5rem}
+  .search{margin-left:0;width:100%}
+  .search input{width:100%;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto}
+  .like-row{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot"></span>91xyz服务器</a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+      <span class="sr">展开或收起导航菜单</span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#plans">主机方案</a>
+      <a href="#strength">技术实力</a>
+      <a href="#nodes">网络节点</a>
+      <a href="#cases">客户口碑</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系顾问</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">高防 · 弹性 · 秒级交付</p>
+        <h1 id="heroTitle">91xyz服务器：高防游戏服务器租用与云服务器托管平台</h1>
+        <p class="lead">从开服到上线，从建站到扩容，91xyz服务器把机柜、带宽与防护收进一套可自助管理的控制台。多地骨干节点、秒级系统交付、20T 集群式流量清洗，配合全年值守的工程师团队，让每一次开区与每一笔订单都稳稳落地。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#plans">查看主机方案</a>
+          <a class="btn ghost" href="#contact">联系技术顾问</a>
+          <button class="btn ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <ul class="stats">
+          <li><b>200+</b><span>全球接入节点</span></li>
+          <li><b>99.99%</b><span>网络可用性</span></li>
+          <li><b>20T</b><span>集群清洗能力</span></li>
+          <li><b>2 分钟</b><span>系统交付时长</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/91xyz-rack/900/700" width="900" height="700" alt="91xyz服务器机房内的标准机柜与网络交换设备实景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 主机方案 -->
+  <section id="plans" class="band-light" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kv-label">Hosting Plans</span>
+        <h2 id="plansTitle">按业务场景划分的主机方案</h2>
+        <p>方案不按配置堆料排列，而是按真实使用方式来设档：独立开服的竞技服、需要长期在线的游戏服、面向跨境业务的香港云节点，以及承载大流量的独立服务器。可用标签筛选，或直接搜索配置关键词。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="方案标签筛选">
+        <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部方案</button>
+        <button class="chip" type="button" data-tag="游戏" aria-pressed="false">游戏开服</button>
+        <button class="chip" type="button" data-tag="高防" aria-pressed="false">高防防护</button>
+        <button class="chip" type="button" data-tag="云主机" aria-pressed="false">云主机</button>
+        <button class="chip" type="button" data-tag="独立服务器" aria-pressed="false">独立服务器</button>
+        <div class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 105.29 14.29l4.7 4.7 1.42-1.42-4.7-4.7A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg>
+          <label class="sr" for="planSearch">搜索主机配置关键词</label>
+          <input id="planSearch" type="search" placeholder="搜索配置：高防、CN2、独服…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-line" id="planCount" aria-live="polite">当前显示 6 个方案</p>
+
+      <div class="plan-grid" id="planGrid">
+
+        <article class="plan" data-tags="云主机 高防" data-keywords="入门云主机 2核4G 60GB NVMe 3Mbps 建站 网站">
+          <span class="tag">云主机</span>
+          <h3>入门云主机</h3>
+          <ul class="spec">
+            <li>2 核 CPU / 4GB 内存</li>
+            <li>60GB NVMe 固态</li>
+            <li>3Mbps 独享带宽</li>
+            <li>基础防护 20Gbps</li>
+          </ul>
+          <p class="price"><strong>¥39</strong><span>/ 月起</span></p>
+          <a class="btn small" href="#contact">咨询该方案</a>
+        </article>
+
+        <article class="plan" data-tags="游戏 高防" data-keywords="高防游戏服 开服 竞技 100Gbps 清洗 4核16G">
+          <span class="tag">游戏 · 高防</span>
+          <h3>高防游戏服务器</h3>
+          <ul class="spec">
+            <li>4 核 CPU / 16GB 内存</li>
+            <li>120GB NVMe 固态</li>
+            <li>100Gbps 自动清洗</li>
+            <li>支持开区模板与快照</li>
+          </ul>
+          <p class="price"><strong>¥199</strong><span>/ 月起</span></p>
+          <a class="btn small" href="#contact">咨询该方案</a>
+        </article>
+
+        <article class="plan" data-tags="云主机" data-keywords="香港云 CN2 免备案 跨境 小程序 2核4G">
+          <span class="tag">云主机</span>
+          <h3>香港云 · CN2 直连</h3>
+          <ul class="spec">
+            <li>2 核 CPU / 4GB 内存</li>
+            <li>50GB SSD 系统盘</li>
+            <li>CN2 双程直连线路</li>
+            <li>免备案，即开即用</li>
+          </ul>
+          <p class="price"><strong>¥89</strong><span>/ 月起</span></p>
+          <a class="btn small" href="#contact">咨询该方案</a>
+        </article>
+
+        <article class="plan" data-tags="独立服务器" data-keywords="独立服务器 独服 E5-2680v4 64GB 30M BGP 物理机">
+          <span class="tag">独立服务器</span>
+          <h3>独立服务器 E5 入门档</h3>
+          <ul class="spec">
+            <li>E5-2680v4 / 64GB ECC</li>
+            <li>1TB SSD 企业盘</li>
+            <li>30Mbps BGP 三线</li>
+            <li>独立硬件，独享资源</li>
+          </ul>
+          <p class="price"><strong>¥699</strong><span>/ 月起</span></p>
+          <a class="btn small" href="#contact">咨询该方案</a>
+        </article>
+
+        <article class="plan" data-tags="独立服务器 高防" data-keywords="站群 大带宽 多IP 100M 高防200G 独立服务器">
+          <span class="tag">独立 · 高防</span>
+          <h3>站群大带宽独服</h3>
+          <ul class="spec">
+            <li>多 IP 站群资源</li>
+            <li>100Mbps 独享带宽</li>
+            <li>200Gbps 高防清洗</li>
+            <li>多线路故障自动切换</li>
+          </ul>
+          <p class="price"><strong>¥1299</strong><span>/ 月起</span></p>
+          <a class="btn small" href="#contact">咨询该方案</a>
+        </article>
+
+        <article class="plan" data-tags="游戏" data-keywords="竞技服 专线 8核32G 低延迟 240GB NVMe 游戏">
+          <span class="tag">游戏</span>
+          <h3>竞技服低延迟专线</h3>
+          <ul class="spec">
+            <li>8 核 CPU / 32GB 内存</li>
+            <li>240GB NVMe 固态</li>
+            <li>游戏专线，低抖动</li>
+            <li>峰值 2000 人同时在线的实测余量</li>
+          </ul>
+          <p class="price"><strong>¥459</strong><span>/ 月起</span></p>
+          <a class="btn small" href="#contact">咨询该方案</a>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="planEmpty" hidden>没有匹配到符合条件的主机方案，试试更换标签，或直接联系顾问定制配置。</p>
+    </div>
+  </section>
+
+  <!-- 技术实力 -->
+  <section id="strength" aria-labelledby="strengthTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kv-label">Infrastructure</span>
+        <h2 id="strengthTitle">稳定来自可被验证的架构细节</h2>
+        <p>91xyz服务器把网络、存储与防护拆成可独立调节的模块，任一环节出现波动都会在控制台留下可追溯的记录，排查不再靠猜。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">盾</div>
+          <h3>20T 分布式清洗</h3>
+          <p>全网节点共享防护池，攻击流量在边缘节点即被识别并牵引清洗，源站业务不中断；防护带宽可按需升级，无需更换主机。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">快</div>
+          <h3>秒级系统交付</h3>
+          <p>模板化镜像与预置网络策略，订单通过后两分钟内完成系统安装、端口放行与登录信息分发，开区不再排队等人工。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">网</div>
+          <h3>三线 BGP 与 CN2</h3>
+          <p>电信、联通、移动多线互备，跨境业务走 CN2 双程直连，晚高峰依然保持低抖动与稳定丢包率，玩家和无感刷新都不受影响。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">守</div>
+          <h3>7×24 值守与迁移</h3>
+          <p>工程师全年无休在线，提供免费环境迁移、快照回滚与应急扩容指引，故障响应以分钟计，凌晨也有人接电话。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 网络节点 -->
+  <section id="nodes" class="band-tint" aria-labelledby="nodesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kv-label">Network Nodes</span>
+        <h2 id="nodesTitle">就近接入的多地机房节点</h2>
+        <p>节点分布在华东、华北、华南与海外骨干枢纽。用户可就近接入，灾备与多活部署也不再是昂贵的选项。</p>
+      </div>
+      <figure class="node-media">
+        <img src="https://picsum.photos/seed/91xyz-idc/1200/520" width="1200" height="520" alt="91xyz服务器多地域机房节点与骨干网络分布实景" loading="lazy">
+      </figure>
+      <div class="node-grid">
+        <article class="node">
+          <div class="meta"><span>上海 · 华东</span><span>8ms</span></div>
+          <h3>BGP 三线机房</h3>
+          <p>T3+ 等级机房，带宽 10G 起配，覆盖长三角玩家的低延迟接入。</p>
+        </article>
+        <article class="node">
+          <div class="meta"><span>北京 · 华北</span><span>12ms</span></div>
+          <h3>BGP 多线机房</h3>
+          <p>多运营商互备，适合北方用户群与政企类业务的稳定托管。</p>
+        </article>
+        <article class="node">
+          <div class="meta"><span>广州 · 华南</span><span>18ms</span></div>
+          <h3>双线高速机房</h3>
+          <p>电信联通双线直连，南方开服与直播推流延迟表现均衡。</p>
+        </article>
+        <article class="node">
+          <div class="meta"><span>香港</span><span>26ms</span></div>
+          <h3>CN2 双程直连</h3>
+          <p>免备案节点，跨境小程序与外贸站点的高性价比选择。</p>
+        </article>
+        <article class="node">
+          <div class="meta"><span>新加坡</span><span>42ms</span></div>
+          <h3>国际出口节点</h3>
+          <p>面向东南亚业务，国际带宽充足，适合多语言应用与分发。</p>
+        </article>
+        <article class="node">
+          <div class="meta"><span>洛杉矶</span><span>148ms</span></div>
+          <h3>北美节点</h3>
+          <p>覆盖北美玩家与跨境独立站，支持按项目临时扩容带宽。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 客户口碑 -->
+  <section id="cases" class="band-light" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kv-label">Feedback</span>
+        <h2 id="casesTitle">来自真实用户的日常反馈</h2>
+        <p>我们更愿意听这些具体的细节：峰值在线人数、接口响应时间、半夜的一次应急处理。它们比任何宣传语都更有说服力。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case">
+          <blockquote>“竞技服周末峰值同时在线一千两百多人，延迟曲线几乎没抬头，这是我最看重的一点。”</blockquote>
+          <div class="who">
+            <img src="https://picsum.photos/seed/91xyz-a1/96/96" width="96" height="96" alt="竞技平台运维负责人陈工的头像" loading="lazy">
+            <div><b>陈工</b><span>MOBA 竞技平台 · 运维负责人</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <blockquote>“改用香港 CN2 节点后，小程序接口响应时间从 180ms 降到 60ms，客户投诉少了一大半。”</blockquote>
+          <div class="who">
+            <img src="https://picsum.photos/seed/91xyz-a2/96/96" width="96" height="96" alt="跨境电商技术主管林女士的头像" loading="lazy">
+            <div><b>林女士</b><span>跨境电商 · 技术主管</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <blockquote>“凌晨两点被通报攻击，值班工程师十几分钟就完成清洗策略调整，服务器全程没掉线。”</blockquote>
+          <div class="who">
+            <img src="https://picsum.photos/seed/91xyz-a3/96/96" width="96" height="96" alt="独立游戏服主阿凯的头像" loading="lazy">
+            <div><b>阿凯</b><span>独立游戏服 · 服主</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="like-row">
+        <button class="like" id="likeBtn" type="button" aria-pressed="false">
+          <span class="heart" aria-hidden="true">♥</span> 为 91xyz服务器 点个赞
+          <b id="likeCount">1284</b>
+        </button>
+        <span class="hint">已有 1284 位用户给出推荐，数据每日更新。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band-tint" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kv-label">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>动手之前先看清楚，下面这些是用户问得最多的五件事。点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          91xyz服务器的游戏服务器需要备案吗？
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>选择香港、新加坡或洛杉矶节点无需备案，购买后即可上线；选择境内节点需按流程提交 ICP 备案资料，我们的顾问会全程协助核对材料，避免反复退回。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          更换服务器时数据迁移麻烦吗？
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>91xyz服务器提供免费迁移协助。工程师会先评估现有环境，规划停机窗口，再通过快照与增量同步完成数据搬迁，线上业务通常在几十分钟内完成切换。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          遭遇攻击时平台如何处理？
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>流量进入全网防护池后，由边缘节点识别异常特征并自动牵引清洗，值班工程师同步介入调整策略；若攻击规模持续攀升，会临时提升防护带宽并给出加固建议。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          支持哪些付费方式与退款政策？
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>支持月付、季付、年付及对公转账，年付享阶梯折扣。首次购买 72 小时内，若出现无法解决的网络或硬件问题，可申请整月退款。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          可以安装哪些操作系统与运维面板？
+          <span class="ico" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>控制台提供 CentOS、Ubuntu、Debian、Windows Server 等常用镜像，也支持自定义 ISO 与常见运维面板的一键安装，重装系统不影响数据盘的挂载配置。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="contact" aria-labelledby="contactTitle">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="kv-label">Contact</span>
+        <h2 id="contactTitle">准备好上机了吗？</h2>
+        <p>把你的业务类型、预期在线人数与目标地域告诉顾问，91xyz服务器会在十分钟内给出一套可落地的配置建议，包含带宽估算与防护档位，不做无意义的加配。</p>
+        <div class="contact-actions">
+          <button class="btn primary" id="bookBtn" type="button">预约技术顾问</button>
+          <a class="btn ghost" href="#plans">再看看方案</a>
+        </div>
+      </div>
+      <ul class="info-list">
+        <li><strong>服务热线</strong><span>400-840-1920（7×24 小时）</span></li>
+        <li><strong>技术邮箱</strong><span>support@91xyz.example</span></li>
+        <li><strong>值班方式</strong><span>控制台工单 + 电话双通道，全年无休</span></li>
+        <li><strong>办公地址</strong><span>上海市浦东新区张江科技园 B 座 8 层</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="logo"><span class="dot"></span>91xyz服务器</p>
+      <p>高防游戏服务器租用与云服务器托管服务商，为游戏、电商与内容业务提供稳定算力与低延迟网络。</p>
+    </div>
+    <div>
+      <h3>主机服务</h3>
+      <ul>
+        <li><a href="#plans">高防游戏服务器</a></li>
+        <li><a href="#plans">云服务器托管</a></li>
+        <li><a href="#plans">独立服务器</a></li>
+        <li><a href="#plans">站群大带宽</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>快速入口</h3>
+      <ul>
+        <li><a href="#strength">技术实力</a></li>
+        <li><a href="#nodes">网络节点</a></li>
+        <li><a href="#cases">客户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li>服务热线：400-840-1920</li>
+        <li>邮箱：support@91xyz.example</li>
+        <li>地址：上海浦东张江科技园 B 座</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">© 2026 91xyz服务器 · 高防游戏服务器租用与云服务器托管 · 沪ICP备2026000000号</div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function () {
+      var opened = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', opened ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A' && mainNav.classList.contains('open')) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* 方案标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var plans = Array.prototype.slice.call(document.querySelectorAll('.plan'));
+  var searchInput = document.getElementById('planSearch');
+  var emptyTip = document.getElementById('planEmpty');
+  var countLine = document.getElementById('planCount');
+  var activeTag = '全部';
+
+  function applyFilter() {
+    var kw = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var shown = 0;
+    plans.forEach(function (plan) {
+      var tags = (plan.getAttribute('data-tags') || '').split(/\s+/);
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var hay = ((plan.getAttribute('data-keywords') || '') + ' ' + plan.textContent).toLowerCase();
+      var kwOk = !kw || hay.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      plan.hidden = !show;
+      if (show) { shown++; }
+    });
+    if (emptyTip) { emptyTip.hidden = shown !== 0; }
+    if (countLine) { countLine.textContent = '当前显示 ' + shown + ' 个方案'; }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  if (searchInput) { searchInput.addEventListener('input', applyFilter); }
+  applyFilter();
+
+  /* FAQ 折叠展开 */
+  var faqButtons = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = btn.nextElementSibling;
+      var isOpen = btn.getAttribute('aria-expanded') === 'true';
+      faqButtons.forEach(function (other) {
+        if (other !== btn && other.getAttribute('aria-expanded') === 'true') {
+          other.setAttribute('aria-expanded', 'false');
+          if (other.nextElementSibling) { other.nextElementSibling.style.maxHeight = '0px'; }
+        }
+      });
+      btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      if (panel) { panel.style.maxHeight = isOpen ? '0px' : panel.scrollHeight + 'px'; }
+    });
+  });
+
+  /* 点赞数字变化 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if (likeBtn && likeCount) {
+    var base = parseInt(likeCount.textContent, 10) || 0;
+    var liked = false;
+    likeBtn.addEventListener('click', function () {
+      liked = !liked;
+      likeBtn.classList.toggle('on', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      likeCount.textContent = liked ? (base + 1) : base;
+    });
+  }
+
+  /* Toast 提示 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) { return; }
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制本页链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast('本页链接已复制，欢迎分享给同行');
+        }, function () {
+          showToast('复制未成功，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('本页链接：' + url);
+      }
+    });
+  }
+
+  /* 预约技术顾问 */
+  var bookBtn = document.getElementById('bookBtn');
+  if (bookBtn) {
+    bookBtn.addEventListener('click', function () {
+      showToast('需求已记录，技术顾问将在 10 分钟内与您联系');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function () {
+      toTop.classList.toggle('show', window.scrollY > 520);
+    }, { passive: true });
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
